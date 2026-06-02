@@ -30,7 +30,7 @@ Calgary dashboard
 - **NASA Earthdata (MODIS)** — land cover classification + peak growing season NDVI
 - **Alberta Detailed Soil Survey + SoilGrids** — soil pH and texture (hybrid layer)
 - **OpenStreetMap** — urban land use suitability tiers
-- **Climate AB / Environment Canada** — chinook frequency + frost dates *(pending)*
+- **Climate AB / Environment Canada** — chinook frequency + frost dates
 - **GBIF** — Alberta native species list, Northern Prairies ecoregion *(pending)*
 
 ### ML + GIS Layer
@@ -54,7 +54,7 @@ Calgary dashboard
 | Data extraction pipeline | Complete |
 | Spatial join + feature store | In progress |
 | Site suitability model | Pending |
-| Climate layer (chinook) | Pending |
+| Climate layer (chinook) | Complete |
 | Species matching | Pending |
 | Governance agent | Pending |
 | Dashboard | Pending |
@@ -98,11 +98,12 @@ miyawaki-forest-planner/
 │   ├── output/          # MODIS land cover + NDVI GeoTIFFs
 │   ├── soil/            # Soil pH + texture hybrid GeoTIFFs
 │   ├── osm/             # OpenStreetMap suitability raster
-│   ├── climate/         # Chinook + frost data (pending)
+│   ├── climate/         # Chinook + frost data
 │   ├── gbif/            # Native species list (pending)
 │   └── feature_store/   # Final site-level feature table
 ├── notebooks/
-│   └── 01_spatial_join.ipynb
+│   └── spatial_join_01.ipynb
+|   ├── climate_chinook.ipynb
 ├── src/
 │   ├── spatial_join.py  # Site grid + raster extraction
 │   ├── suitability.py   # Site scoring model (pending)

@@ -1,0 +1,21 @@
+{
+  "chinook_events_per_winter_mean": 17.0,
+  "chinook_events_per_winter_std": 3.1,
+  "chinook_events_per_winter_min": 12,
+  "chinook_events_per_winter_max": 24,
+  "reliable_seasons": 23,
+  "period": "1995\u20132019",
+  "detection_method": "Nkemdirim (1991)",
+  "station": "YYC Calgary International Airport",
+  "spatial_assumption": "uniform city-wide",
+  "application": "species matching constraint \u2014 chinook-resilient species required",
+  "frost_free_days_mean": 133.5,
+  "frost_free_days_std": 19.8,
+  "frost_free_days_min": 93,
+  "frost_free_days_max": 185,
+  "typical_last_spring_frost": "May 11",
+  "typical_first_fall_frost": "Oct 02",
+  "frost_station": "YYC Calgary International Airport",
+  "frost_spatial_assumption": "uniform city-wide \u2014 within-city gradient not significant at 250m",
+  "frost_application": "species matching constraint \u2014 minimum frost-free days required"
+}
